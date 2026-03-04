@@ -1,0 +1,7 @@
+{
+  "POLL_URL": "http://192.168.8.9:3000/",
+  "OCCUPIED_FILE": "one.jpg",
+  "AVAILABLE_FILE": "two.jpg",
+  "POLL_FREQ_SECONDS": 5,
+  "REQUEST_TIMEOUT": 3
+}
